@@ -1,0 +1,40 @@
+{
+    "name": "aimanecouissi/module-user-startup-page-admin-ui",
+    "version": "1.0.0",
+    "description": "Add a Startup Page field to Admin user forms",
+    "type": "magento2-module",
+    "keywords": [
+        "magento2",
+        "magento",
+        "adobe-commerce",
+        "admin",
+        "user",
+        "startup-page"
+    ],
+    "homepage": "https://github.com/aimanecouissi/magento2-module-user-startup-page-admin-ui",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Aimane Couissi",
+            "email": "contact@aimanecouissi.com",
+            "homepage": "https://www.aimanecouissi.com/",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "magento/framework": "103.0.*"
+    },
+    "support": {
+        "issues": "https://github.com/aimanecouissi/magento2-module-user-startup-page-admin-ui/issues",
+        "source": "https://github.com/aimanecouissi/magento2-module-user-startup-page-admin-ui"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "AimaneCouissi\\UserStartupPageAdminUi\\": ""
+        }
+    }
+}
